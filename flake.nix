@@ -75,6 +75,7 @@
             go-task # task runner, taskfile.yml
             go-tools # go, staticcheck
             gopls # go, lsp
+            (runCommand "bsd-sed" { } "mkdir -p $out/bin; ln -s /usr/bin/sed $out/bin/sed") # sed, BSD before stdenv gnused
           ];
         };
       });
